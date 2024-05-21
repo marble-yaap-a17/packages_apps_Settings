@@ -865,4 +865,8 @@
     <string name="berry_black_theme_title">Pure black</string>
     <string name="berry_black_theme_purpose" translatable="false">Whether the pure dark theme is enabled</string>
     <string name="berry_black_theme_summary">Pure black background for dark theme</string>
+
+    <!-- Hide screen capture status -->
+    <string name="hide_screen_capture_status_title">Hide screen capture status</string>
+    <string name="hide_screen_capture_status_summary">Hide screen capture and screen record status from all applications. Can be convenient in some cases but may lead to privacy leaks. Need to restart applications for the change to take effect.</string>
 </resources>

@@ -256,4 +256,11 @@
                 android:targetPackage="com.google.attestation.verifier" />
     </Preference>
 
+    <com.yasp.settings.preferences.GlobalSettingSwitchPreference
+        android:order="95"
+        android:key="hide_screen_capture_status"
+        android:title="@string/hide_screen_capture_status_title"
+        android:summary="@string/hide_screen_capture_status_summary"
+        android:defaultValue="false"/>
+
 </PreferenceScreen>
