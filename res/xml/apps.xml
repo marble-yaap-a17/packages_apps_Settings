@@ -61,6 +61,14 @@
         settings:controller="com.android.settings.applications.DefaultAppsPreferenceController"/>
 
     <Preference
+        android:key="app_lock_settings"
+        android:title="@string/app_lock_title"
+        android:summary="@string/app_lock_summary"
+        android:order="-994"
+        android:fragment="com.android.settings.security.AppLockSettingsFragment"
+        settings:controller="com.android.settings.security.AppLockPreferenceController"/>
+
+    <Preference
         android:key="cloned_apps"
         android:title="@string/cloned_apps_dashboard_title"
         android:summary="@string/summary_placeholder"
