@@ -749,9 +749,6 @@
     <string name="ltpo_features_title">Habilitar recursos LTPO</string>
     <string name="ltpo_features_summary">Habilita recursos adaptativos de inatividade e taxa de quadros específicos do dispositivo para melhorar a eficiência</string>
 
-    <!-- Keybox Data -->
-    <string name="keybox_data_title">Selecione o XML da keybox</string>
-    <string name="keybox_data_summary">Selecionar o XML do Keybox para falsificar atestado de chave para todos os aplicativos do sistema. Clique no botão excluir para redefinir os valores de dados Keybox usados pelo sistema.</string>
 
     <!-- Charging sounds / vibration -->
     <string name="charging_sounds">Sons de carregamento</string>
