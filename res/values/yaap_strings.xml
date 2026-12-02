@@ -1096,4 +1096,7 @@
     <string name="user_select_spoofing_profile_title">Select spoofing profile</string>
     <string name="user_selectable_app_spoofing_summary">Spoof device properties for specific apps and games</string>
     <string name="user_selectable_app_spoofing_title">App and game spoofing</string>
+
+    <string name="miscellaneous_pairip_activity_block_summary">Prevent apps from showing the "Get this app from Play" screen when not installed via the Play Store</string>
+    <string name="miscellaneous_pairip_activity_block_title">Block PairIP license check</string>
 </resources>

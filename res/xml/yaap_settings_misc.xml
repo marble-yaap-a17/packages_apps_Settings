@@ -38,4 +38,18 @@
         android:title="@string/transport_selector_title"
         android:defaultValue="0" />
 
+    <!-- Default USB configuration -->
+    <Preference
+        android:key="default_usb_configuration"
+        android:title="@string/usb_default_config_title"
+        android:summary="@string/usb_default_config_summary"
+        android:fragment="com.android.settings.connecteddevice.usb.UsbDefaultFragment" />
+
+    <!-- Block PairIP license check -->
+    <com.yasp.settings.preferences.SystemPropertySwitchPreference
+        android:key="persist.sys.pairip.activity.block"
+        android:title="@string/miscellaneous_pairip_activity_block_title"
+        android:summary="@string/miscellaneous_pairip_activity_block_summary"
+        android:defaultValue="false" />
+
 </PreferenceScreen>
